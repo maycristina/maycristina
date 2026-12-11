@@ -5,3 +5,7 @@ Systems developer and UX/UI designer with over 5 years of experience. Broad expe
 ![Most used languages](./metrics.languages.svg)
 
 **LinkedIn:** [in/mayara-cristina](https://www.linkedin.com/in/mayara-cristina/)
+
+**Site:** [mayaracristina.dev](https://mayaracristina.dev/) · **Studio:** [MABO](https://mabo.cc/) · **Behance:** [mayara-cristina](https://www.behance.net/mayara-cristina)
+
+**Projects:** [Jim — Accessible Converter](https://github.com/maycristina/jim-conversor-acessivel) (WordPress plugin, [jim.mabo.cc](https://jim.mabo.cc/)) · [Coin in Box](https://coininbox.cc/) · [free browser-based tools](https://mabo.cc/)
